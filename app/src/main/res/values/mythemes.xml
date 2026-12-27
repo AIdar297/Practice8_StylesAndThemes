@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cafe" parent="Theme.AppCompat.Light">
+        <item name="colorPrimary">@color/cafe_primary</item>
+        <item name="colorPrimaryDark">@color/cafe_primary</item>
+        <item name="colorAccent">@color/cafe_accent</item>
+        <item name="android:windowBackground">@color/cafe_surface</item>
+        <item name="android:textColorPrimary">@color/cafe_on_surface</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
